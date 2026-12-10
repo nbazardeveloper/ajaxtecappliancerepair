@@ -137,10 +137,26 @@ export const Route = createFileRoute("/")({
           children: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            name: "Ajaxtec Appliance Repair",
+            "@id": "https://ajaxtec.com/",
+            url: "https://ajaxtec.com/",
+            name: "AjaxTec Appliance Repair",
             telephone: "+1-267-447-8580",
             email: "ajaxtecappliancerepair@gmail.com",
-            image: "https://ajaxtec.com/images/hero.webp",
+            image: [
+              "https://ajaxtec.com/images/hero.webp",
+              "https://ss4.ezlocal.com/img/profiles/u/2026/19932725/photo_5014986901135494268_y.jpg",
+            ],
+            sameAs: [
+              "https://ezlocal.com/pa/philadelphia/appliance-repair-service/0919932725",
+              "https://share.google/529Yg7NfvbzOIqVnQ",
+            ],
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: "Philadelphia",
+              addressRegion: "PA",
+              postalCode: "19067",
+              addressCountry: "US",
+            },
             priceRange: "$$",
             areaServed: [
               "Trenton",
