@@ -24,7 +24,7 @@ export function LandingHeader({
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4 md:h-24 md:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-2 px-4 sm:gap-4 md:h-24 md:px-8">
         <Link
           to="/"
           aria-label="Ajaxtec Appliance Repair — home"
@@ -35,7 +35,7 @@ export function LandingHeader({
             alt=""
             width={283}
             height={77}
-            className="h-9 w-auto flex-shrink-0 md:h-12"
+            className="h-7 w-auto flex-shrink-0 sm:h-9 md:h-12"
           />
           <span className="hidden flex-col leading-tight sm:flex">
             <span className="text-base font-semibold tracking-tight">Ajaxtec Appliance Repair</span>
@@ -46,8 +46,8 @@ export function LandingHeader({
         </Link>
 
         <a href={telHref} onClick={trackCall(telHref)}>
-          <Button size="lg" className="gap-2">
-            <Phone className="h-4 w-4" /> {phone}
+          <Button size="lg" className="gap-2 px-3 sm:px-8">
+            <Phone className="h-4 w-4 max-[359px]:hidden" /> {phone}
           </Button>
         </a>
       </div>
